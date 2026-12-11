@@ -98,7 +98,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Przelewy24 Agentic Access](https://apis.io/agentic-access/przelewy24/przelewy24-agentic-access/)
 
-#### JSON Schema (272)
+#### JSON Schema (317)
 
 The data models the API reads and writes.
 
@@ -127,14 +127,15 @@ The data models the API reads and writes.
 - [BlikAlias200](https://apis.io/schemas/przelewy24/BlikAlias200/)
 - [BlikChargeByAliasResponse](https://apis.io/schemas/przelewy24/BlikChargeByAliasResponse/)
 - [BlikChargeByCodeResponse](https://apis.io/schemas/przelewy24/BlikChargeByCodeResponse/)
-- …and 247 more published on APIs.io
+- …and 292 more published on APIs.io
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [context Context](https://apis.io/jsonld/przelewy24/context/)
 - [Provider Context](https://apis.io/jsonld/przelewy24/provider/)
+- [Przelewy24 Context](https://apis.io/jsonld/przelewy24/przelewy24-context/)
 
 #### Examples (141)
 
@@ -185,11 +186,30 @@ Postman and Open Collection request collections.
 - [Ekspres Przelewy24 REST API Documentation Additional API functionality Report API API](https://apis.io/collections/przelewy24/open-przelewy24-report-api-api/)
 - [Ekspres Przelewy24 REST API Documentation Additional API functionality Transaction service API API](https://apis.io/collections/przelewy24/open-przelewy24-transaction-service-api-api/)
 
-#### Governance rules (1)
+#### Overlays (13)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Przelewy24 Additional Api Functionality Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-additional-api-functionality-api-phrasing-overlay/)
+- [Przelewy24 Additional Services Mass Payments Transactions Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-additional-services-mass-payments-transactions-api-phrasing-overlay/)
+- [Przelewy24 Apay Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-apay-api-api-phrasing-overlay/)
+- [Przelewy24 Blik Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-blik-api-api-phrasing-overlay/)
+- [Przelewy24 Card Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-card-api-api-phrasing-overlay/)
+- [Przelewy24 Ekspres P24 Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-ekspres-p24-api-api-phrasing-overlay/)
+- [Przelewy24 Gpay Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-gpay-api-api-phrasing-overlay/)
+- [Przelewy24 Marketplace Management Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-marketplace-management-api-api-phrasing-overlay/)
+- [Przelewy24 Marketplace Merchant Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-marketplace-merchant-api-api-phrasing-overlay/)
+- [Przelewy24 Marketplace Partner Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-marketplace-partner-api-api-phrasing-overlay/)
+- [Przelewy24 Recursion Dopayment Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-recursion-dopayment-api-phrasing-overlay/)
+- [Przelewy24 Report Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-report-api-api-phrasing-overlay/)
+- [Przelewy24 Transaction Service Api Api Phrasing Overlay](https://apis.io/overlays/przelewy24/przelewy24-transaction-service-api-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Przelewy24 — jsonschema rules](https://apis.io/rules/przelewy24/przelewy24-jsonschema-spectral-rules/)
+- [Przelewy24 API Rules](https://apis.io/rules/przelewy24/przelewy24-rules/)
 
 #### Security (2)
 
@@ -220,27 +240,30 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.przelewy24.pl/en)
+- [Website](https://www.przelewy24.pl/)
 - [Documentation](https://developers.przelewy24.pl/)
 - [Pricing](https://www.przelewy24.pl/en/offer/commissions-and-fees)
+- [Sign up](https://s.przelewy24.pl/register2024)
 - [Support](https://www.przelewy24.pl/en/help-center/api-technical-support)
 - [Blog](https://www.przelewy24.pl/en/news)
+- [Security](https://www.przelewy24.pl/en/security)
+- [GitHub](https://github.com/przelewy24)
 - [Status](https://status.przelewy24.pl/)
 
 ## API Evangelist rating
 
-**Kin Score 37.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 55.4 |
+| Contract quality | 68.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 15.8 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 28.9 |
+| Access clarity | 23.4 |
 
-**Agent readiness 27.3** — agent-aware
+**Agent readiness 30.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -251,7 +274,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -263,8 +286,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/przelewy24/](https://apis.io/providers/przelewy24/).
 
